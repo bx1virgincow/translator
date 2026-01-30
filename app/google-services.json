@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1080989521044",
+    "project_id": "translator-d985e",
+    "storage_bucket": "translator-d985e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080989521044:android:d71cbf62fd7f92cba71081",
+        "android_client_info": {
+          "package_name": "com.example.translator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbyrE6kUcGNpjC3RaXDoNd2ORMc2tq1tI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
